@@ -26,7 +26,7 @@ export function formatErrorReport(
 ): string {
     const request = [error.method, error.url].filter(Boolean).join(" ");
     const lines = [
-        "SEB Server GUI error report",
+        "MUT Exam Server GUI error report",
         `Time:    ${now.toISOString()}`,
         `Request: ${request || "unknown"}`,
         `Status:  ${statusOf(error) ?? "none"}`,

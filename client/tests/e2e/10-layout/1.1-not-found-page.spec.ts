@@ -23,7 +23,7 @@ test.describe("10 Layout - NOT FOUND PAGE", () => {
 
         await notFoundPage.expectVisible();
         await expect(notFoundPage.page).toHaveTitle(
-            "Page not found | SEB Server",
+            "Page not found | MUT Exam Server",
         );
         expect(notFoundPage.page.url()).toContain(unknownPath);
     });

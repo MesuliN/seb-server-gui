@@ -12,7 +12,7 @@
                     <img
                         :alt="translate('screenReader.logo')"
                         class="w-100 h-auto"
-                        src="/img/seb-logo-no-border.png"
+                        src="/img/mut-logo.png"
                         style="max-width: 150px"
                     />
                 </div>

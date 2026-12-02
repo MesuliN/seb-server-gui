@@ -169,7 +169,7 @@
                             <div class="proctor-info">
                                 <div class="proctor-info__group">
                                     <h2 class="proctor-info__title">
-                                        SEB Session Info
+                                        MUT Exam Browser Session Info
                                     </h2>
                                     <div
                                         v-for="(value, key) in sessionInfodata"

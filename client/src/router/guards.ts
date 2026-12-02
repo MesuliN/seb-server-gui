@@ -6,8 +6,8 @@ import { guiAbilitiesQueryOptions } from "@/composables/useGuiAbilities";
 import i18n from "@/i18n";
 import { queryClient } from "@/services/http/queryClient";
 
-const DEFAULT_TITLE = "SEB Server";
-const TITLE_SUFFIX = " | SEB Server";
+const DEFAULT_TITLE = "MUT Exam Server";
+const TITLE_SUFFIX = " | MUT Exam Server";
 
 export function installGuards(router: Router): void {
     router.beforeEach(async (to) => {

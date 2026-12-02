@@ -74,7 +74,7 @@
                             <v-row class="mt-2 mb-2">
                                 <v-col v-if="info.numberOfSessions">
                                     {{
-                                        `SEB Server Sessions: ${info.numberOfSessions}`
+                                        `MUT Exam Server Sessions: ${info.numberOfSessions}`
                                     }}
                                 </v-col>
                                 <v-col v-if="info.spsGroups">
@@ -139,7 +139,7 @@
                                 <v-row class="mt-2 mb-2">
                                     <v-col v-if="info.numberOfSessions">
                                         {{
-                                            `SEB Server Sessions: ${info.numberOfSessions}`
+                                            `MUT Exam Server Sessions: ${info.numberOfSessions}`
                                         }}
                                     </v-col>
                                     <v-col v-if="info.spsGroups">
@@ -195,7 +195,7 @@
                             <v-row class="mt-2 mb-2">
                                 <v-col v-if="info.numberOfSessions">
                                     {{
-                                        `SEB Server Sessions: ${info.numberOfSessions}`
+                                        `MUT Exam Server Sessions: ${info.numberOfSessions}`
                                     }}
                                 </v-col>
                                 <v-col v-if="info.spsGroups">

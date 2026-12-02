@@ -12,12 +12,16 @@
                 data-testid="layout-appLogo-link"
                 :to="homeRoute"
             >
-                <v-avatar density="comfortable" rounded="0" size="large">
-                    <v-img
-                        :alt="$t('navigation.screenReader.titleImage')"
-                        src="/img/seb-logo-no-border.png"
-                    />
-                </v-avatar>
+                <img
+                    :alt="$t('navigation.screenReader.titleImage')"
+                    class="flex-shrink-0"
+                    src="/img/mut-logo.png"
+                    :style="{
+                        maxHeight: '48px',
+                        maxWidth: '120px',
+                        objectFit: 'contain',
+                    }"
+                />
             </RouterLink>
 
             <v-divider class="align-self-stretch flex-grow-0 my-2" vertical />
@@ -71,7 +75,7 @@
 <script setup lang="ts">
 import type { RouteLocationAsRelative } from "vue-router";
 import { RouterLink } from "vue-router";
-import { VAvatar, VCard, VDivider, VImg, VSpacer } from "vuetify/components";
+import { VCard, VDivider, VSpacer } from "vuetify/components";
 
 import type { UserAccount } from "@/models/userAccount";
 

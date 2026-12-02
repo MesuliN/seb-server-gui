@@ -61,7 +61,7 @@ const allowedVersionRule = () => {
     for (let v of versions) {
         if (!isSEBVersionValid(v)) {
             sebVersionsValid = false;
-            return "Invalid SEB Version: " + v;
+            return "Invalid MUT Exam Browser Version: " + v;
         }
     }
 

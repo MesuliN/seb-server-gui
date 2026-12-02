@@ -4,10 +4,10 @@
             <v-card class="pa-8 w-100" max-width="600">
                 <div class="d-flex ml-15 mr-15 justify-center">
                     <v-img
-                        alt="SEB Logo"
+                        :alt="translate('screenReader.logo')"
                         class="mb-4"
                         :max-width="150"
-                        src="/img/seb-logo-no-border.png"
+                        src="/img/mut-logo.png"
                     />
                 </div>
                 <div class="d-flex ml-15 mr-15 mt-5 justify-center">

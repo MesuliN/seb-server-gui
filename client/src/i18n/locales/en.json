@@ -13,7 +13,7 @@
     "-------ClientGroupEnum------": "----------",
     "NONE": "none",
     "IP_V4_RANGE": "IP v4 Range",
-    "CLIENT_OS": "SEB Client OS",
+    "CLIENT_OS": "MUT Exam Browser Client OS",
     "NAME_ALPHABETICAL_RANGE": "Alphabetical User Name Range",
     "SP_FALLBACK_GROUP": "Remaining Clients",
     "-------ClientOSEnum------": "----------",
@@ -112,7 +112,7 @@
         "closeButton": "Close"
     },
     "screenReader": {
-        "logo": "SEB Logo"
+        "logo": "MUT logo"
     },
     "clientGroups": {
         "entityNamePlural": "Groups",
@@ -144,7 +144,7 @@
                     "SCREEN_PROCTORING_SINGLE": "Screen Proctoring Single Group",
                     "SCREEN_PROCTORING_FALLBACK": "Screen Proctoring Fallback Group",
                     "IP_V4_RANGE": "IP v4 Range",
-                    "CLIENT_OS": "SEB Client OS",
+                    "CLIENT_OS": "MUT Exam Browser Client OS",
                     "NAME_ALPHABETICAL_RANGE": "Alphabetical User Name Range"
                 }
             },
@@ -178,25 +178,25 @@
         },
         "description": {
             "ip": [
-                "With IP v4 range groups you can group the SEB client connections within a IP ranges.",
-                "Every SEB client that is connected with a given client IP address that is within the",
+                "With IP v4 range groups you can group the MUT Exam Browser client connections within a IP ranges.",
+                "Every MUT Exam Browser client that is connected with a given client IP address that is within the",
                 "defined range (including start and end address) belongs to this group.",
                 "This is mostly useful if you have dedicated managed devices where you know",
                 "the IP ranges for e.g. your computer rooms."
             ],
             "os": [
-                "With SEB Client groups you can group the SEB client connections within the",
+                "With MUT Exam Browser Client groups you can group the MUT Exam Browser client connections within the",
                 "operating system they are running on.",
-                "For this grouping type there is a defined SEB OS type for each",
+                "For this grouping type there is a defined MUT Exam Browser OS type for each",
                 "supported OS; Windows, MacOS and iOS.",
                 "This is mostly useful if you want to monitor and manage",
-                "the SEB clients by different operating system types to give respective support."
+                "the MUT Exam Browser clients by different operating system types to give respective support."
             ],
             "alphabetical": [
-                "With this group you can define an alphabetical range to collect SEB Clients by user session name.",
+                "With this group you can define an alphabetical range to collect MUT Exam Browser Clients by user session name.",
                 "The range is defined by an inclusive starting letter and an inclusive end letter.",
                 "There is no additional check if your defined groups covering the whole alphabet",
-                "Furthermore since the user session name can change during the SEB Connection phase, the group belonging of a SEB Client can change too."
+                "Furthermore since the user session name can change during the MUT Exam Browser Connection phase, the group belonging of a MUT Exam Browser Client can change too."
             ]
         }
     },
@@ -244,9 +244,9 @@
         }
     },
     "loginPage": {
-        "title": "SEB Server",
+        "title": "MUT Exam Server",
         "signIn": "Sign in",
-        "description": "Please fill the form to sign in to your SEB Server Account.",
+        "description": "Please fill the form to sign in to your MUT Exam Server account.",
         "usernamePlaceholder": "Username *",
         "passwordPlaceholder": "Password *",
         "noAccount": "No Account? ",
@@ -304,7 +304,7 @@
             "withURL": {
                 "title": "Exam with URL",
                 "subtitle": "Enter Exam Data",
-                "text": "If you want SEB Server without Assessment Tool Integration, you can add an exam with URL.",
+                "text": "If you want MUT Exam Server without Assessment Tool Integration, you can add an exam with URL.",
                 "fields": {
                     "examName": {
                         "label": "Exam Name"
@@ -342,7 +342,7 @@
             },
             "quitPassword": {
                 "title": "Set Quit Password",
-                "subtitle": "Set the quit password, otherwise a student can easily quit SEB.",
+                "subtitle": "Set the quit password, otherwise a student can easily quit MUT Exam Browser.",
                 "warning": "This password should be kept confidential and shared only with exam supervisors",
                 "importedHint": "Password imported from selected exam template",
                 "fields": {
@@ -511,9 +511,9 @@
                 "subtitle": "Fill out the form. Create a Connection Configuration, if you haven't done so already."
             },
             "seb-settings": {
-                "title": "Enter SEB Settings",
-                "subtitle": "Upload SEB Settings or configure SEB Settings for the SEB Client",
-                "name": "SEB Settings",
+                "title": "Enter MUT Exam Browser Settings",
+                "subtitle": "Upload MUT Exam Browser Settings or configure MUT Exam Browser Settings for the MUT Exam Browser Client",
+                "name": "MUT Exam Browser Settings",
                 "import": "Import Settings"
             },
             "supervisors": {
@@ -574,11 +574,11 @@
                 }
             },
             "sebSettings": {
-                "title": "SEB Settings",
+                "title": "MUT Exam Browser Settings",
                 "modifiedby": "Last modified by",
-                "edit": "Edit SEB Settings",
-                "export": "Export SEB Settings",
-                "import": "Import SEB Settings"
+                "edit": "Edit MUT Exam Browser Settings",
+                "export": "Export MUT Exam Browser Settings",
+                "import": "Import MUT Exam Browser Settings"
             },
             "indicators": {
                 "title": "Indicators",
@@ -659,7 +659,7 @@
             "tableHeaderStatus": "Status"
         },
         "actions": {
-            "downloadSEBLogs": "Export SEB Logs (CSV)",
+            "downloadSEBLogs": "Export MUT Exam Browser Logs (CSV)",
             "showSPS": "Search Screen Proctoring",
             "archive": "Archive this Exam",
             "archiveSelected": "Archive selected"
@@ -693,16 +693,16 @@
             "role": {
                 "pleaseselect": "Please select a Role for the User Account",
                 "info": {
-                    "SEB_SERVER_ADMIN": "A SEB Server Administrator can add and edit the different Institutions in SEB Server. A SEB Server Administrators can also add and edit User Accounts for all Institutions. This is all a SEB Server Administrator sees, if he wants to be able to do more, he needs to create an additional Institutional Admin for himself.",
-                    "INSTITUTIONAL_ADMIN": "An Institutional Administrator sets up SEB Server for his institution. He creates Connection Configurations and Templates, so that the Exam Administrator can easily prepare an exam using an Exam Template. An Institutional Administrator can also manage the User Accounts of his institution. He can do everything what an Exam Administrator and an Exam Supervisor can, that is prepare an exam and also monitor it.",
-                    "EXAM_ADMIN": "An Exam Administrator can prepare and monitor an exam. Preparing an exam, the  Exam Administrator can change part of the SEB Settings for an exam. He has access to the Application and Network Settings of the SEB Settings. To be able to monitor the exam, he needs to add himself as an Exam Supervisor in the exam, he wants to monitor.",
-                    "EXAM_SUPPORTER": "An Exam Supervisor has to be added to an exam as Exam Supervisor to be able to monitor the exam. If you register an account in SEB Server this account automatically receives the Exam Supervisor role. An Institutional Administrator can upgrade a registered account to either Exam Administrator or even Institutional Administrator.",
+                    "SEB_SERVER_ADMIN": "A MUT Exam Server Administrator can add and edit the different Institutions in MUT Exam Server. A MUT Exam Server Administrator can also add and edit User Accounts for all Institutions. This is all a MUT Exam Server Administrator sees; to do more, he needs to create an additional Institutional Admin account for himself.",
+                    "INSTITUTIONAL_ADMIN": "An Institutional Administrator sets up MUT Exam Server for his institution. He creates Connection Configurations and Templates, so that the Exam Administrator can easily prepare an exam using an Exam Template. An Institutional Administrator can also manage the User Accounts of his institution. He can do everything what an Exam Administrator and an Exam Supervisor can, that is prepare an exam and also monitor it.",
+                    "EXAM_ADMIN": "An Exam Administrator can prepare and monitor an exam. Preparing an exam, the  Exam Administrator can change part of the MUT Exam Browser Settings for an exam. He has access to the Application and Network Settings of the MUT Exam Browser Settings. To be able to monitor the exam, he needs to add himself as an Exam Supervisor in the exam, he wants to monitor.",
+                    "EXAM_SUPPORTER": "An Exam Supervisor has to be added to an exam as Exam Supervisor to be able to monitor the exam. If you register an account in MUT Exam Server this account automatically receives the Exam Supervisor role. An Institutional Administrator can upgrade a registered account to either Exam Administrator or even Institutional Administrator.",
                     "TEACHER": "A Teacher can monitor the exams they have been assigned to, similar to an Exam Supervisor."
                 }
             }
         },
         "registerPage": {
-            "title": "SEB Server",
+            "title": "MUT Exam Server",
             "labels": {
                 "institutionLabel": "Institution *",
                 "usernameLabel": "Username *",
@@ -716,7 +716,7 @@
             },
             "info": {
                 "alreadyHaveAccount": "Already have an account? ",
-                "accountRegistrationInfo": "Please fill the form to register for a SEB Server account."
+                "accountRegistrationInfo": "Please fill the form to register for a MUT Exam Server account."
             },
             "buttons": {
                 "login": "Login",
@@ -904,7 +904,7 @@
             "MOCKUP": "Testing",
             "OPEN_EDX": "Open edX",
             "MOODLE": "Moodle",
-            "MOODLE_PLUGIN": "Moodle with Seb Server Plugin",
+            "MOODLE_PLUGIN": "Moodle with MUT Exam Server Plugin",
             "ANS_DELFT": "Ans Delft",
             "OPEN_OLAT": "OLAT"
         },
@@ -920,8 +920,8 @@
                     "MISSING_ATTRIBUTE": "There are missing attributes. Please make sure you have set all needed attributes",
                     "TOKEN_REQUEST": "Access is denied. Please make sure your client credentials or access token is correct",
                     "QUIZ_ACCESS_API_REQUEST": "Failed to load quizzes from Assessment Tool",
-                    "QUIZ_RESTRICTION_API_REQUEST": "Failed to apply SEB restriction on the Assessment Tool",
-                    "TEMPLATE_CREATION": "Failed to apply SEB Server templates for Assessment Tool integration",
+                    "QUIZ_RESTRICTION_API_REQUEST": "Failed to apply MUT Exam Browser restriction on the Assessment Tool",
+                    "TEMPLATE_CREATION": "Failed to apply MUT Exam Server templates for Assessment Tool integration",
                     "APPLY_FULL_INTEGRATION": "Failed to apply full Assessment Tool integration"
                 }
             },
@@ -1036,7 +1036,7 @@
             "MOCKUP": "Testing",
             "OPEN_EDX": "Open edX",
             "MOODLE": "Moodle",
-            "MOODLE_PLUGIN": "Moodle with Seb Server Plugin",
+            "MOODLE_PLUGIN": "Moodle with MUT Exam Server Plugin",
             "ANS_DELFT": "Ans Delft",
             "OPEN_OLAT": "OLAT"
         }
@@ -1150,8 +1150,8 @@
             "confirmButtonTitle": "Import",
             "fields": {
                 "file": {
-                    "label": "SEB Configuration File",
-                    "hint": "Drop a SEB Configuration file here or search through file explorer."
+                    "label": "MUT Exam Browser Configuration File",
+                    "hint": "Drop a MUT Exam Browser Configuration file here or search through file explorer."
                 },
                 "password": {
                     "label": "Password"
@@ -1161,7 +1161,7 @@
                 }
             },
             "errors": {
-                "generic": "Failed to upload SEB Configuration, make sure you use the correct file-password. Please try again or contact a system administrator"
+                "generic": "Failed to upload MUT Exam Browser Configuration, make sure you use the correct file-password. Please try again or contact a system administrator"
             }
         },
         "views": {
@@ -1181,8 +1181,8 @@
             "title": "Security",
             "adminPassword": "Administrator Password",
             "confirmAdminPassword": "Confirm Administrator Password",
-            "allowQuit": "Allow user to Quit SEB",
-            "allowQuit_tooltip": "Users can quit SEB with Control-Q, window close or quit button.\nOtherwise use a quit link in your exam system or shutdown/restart the computer.",
+            "allowQuit": "Allow user to Quit MUT Exam Browser",
+            "allowQuit_tooltip": "Users can quit MUT Exam Browser with Control-Q, window close or quit button.\nOtherwise use a quit link in your exam system or shutdown/restart the computer.",
             "quitPassword": "Quit Password",
             "confirmQuitPassword": "Confirm Quit Password",
             "configuration": {
@@ -1190,7 +1190,7 @@
                 "allowPreferencesWindow": "Allow to open Settings window on client (Mac)",
                 "allowPreferencesWindow_tooltip": "Usually disable Settings window on exam clients besides for debugging purposes",
                 "mobileAllowQRCodeConfig": "Allow QR code config",
-                "mobileAllowQRCodeConfig_tooltip": "Allows to start an exam or to reconfigure SEB by scanning a QR code with a link to an SEB Config File. Use slider menu, dock button (if enabled in the User Interface Dock sub-pane) or Home screen quick action",
+                "mobileAllowQRCodeConfig_tooltip": "Allows to start an exam or to reconfigure MUT Exam Browser by scanning a QR code with a link to a MUT Exam Browser Config File. Use slider menu, dock button (if enabled in the User Interface Dock sub-pane) or Home screen quick action",
                 "mobileShowSettings": "Show settings in app",
                 "mobileShowSettings_tooltip": "Shows the ​Edit ​Settings command in the left slider menu. ​If this option is enabled in the client configuration, in​-app settings will also be available after opening an exam config",
                 "mobileShowEditConfigShortcutItem": "Show 'Edit Config File' Quick Action (iOS only)",
@@ -1203,9 +1203,9 @@
                 "1": "Use full screen mode",
                 "2": "Touch optimized",
                 "title": "Browser View Mode",
-                "0_tooltip": "Use window for the SEB browser which can be scaled and moved around, also to another screen of available",
-                "1_tooltip": "Display the SEB browser full screen",
-                "2_tooltip": "Mainly to be used on Windows tablets. In Windows 10, Tablet Mode needs to be activated. Not working with the Create New Desktop kiosk mode, you have to reconfigure the SEB client settings to Disable Explorer Shell."
+                "0_tooltip": "Use window for the MUT Exam Browser which can be scaled and moved around, also to another screen of available",
+                "1_tooltip": "Display the MUT Exam Browser full screen",
+                "2_tooltip": "Mainly to be used on Windows tablets. In Windows 10, Tablet Mode needs to be activated. Not working with the Create New Desktop kiosk mode, you have to reconfigure the MUT Exam Browser client settings to Disable Explorer Shell."
             },
             "main_browser": {
                 "title": "Main Browser Window Size and Position",
@@ -1244,11 +1244,11 @@
                 "mobileStatusBarAppearanceExtended_4": "None - White"
             },
             "task_bar": {
-                "title": "SEB Taskbar / Dock",
+                "title": "MUT Exam Browser Taskbar / Dock",
                 "height": "Dock height",
-                "height_tooltip": "SEB dock height in points (pixel height*2 on Retina displays)",
-                "showTaskBar": "Show SEB taskbar / dock",
-                "showTaskBar_tooltip": "The SEB task bar shows and switches between open browser windows, allowed resources and applications and displays additional controls",
+                "height_tooltip": "MUT Exam Browser dock height in points (pixel height*2 on Retina displays)",
+                "showTaskBar": "Show MUT Exam Browser taskbar / dock",
+                "showTaskBar_tooltip": "The MUT Exam Browser task bar shows and switches between open browser windows, allowed resources and applications and displays additional controls",
                 "showSideMenu": "Show side menu",
                 "raiseHandButtonShow": "Show raise hand button",
                 "raiseHandButtonAlwaysPromptMessage": "Raise hand prompt message",
@@ -1261,19 +1261,19 @@
                 "showBackToStartButton": "Show back to start button",
                 "showInputLanguage": "Show keyboard layout",
                 "showInputLanguage_tooltip": "Shows current keyboard layout and allows to switch between other active keyboard layouts",
-                "showQRVerifyButton": "Show QR code button for SEB Verificator",
+                "showQRVerifyButton": "Show QR code button for MUT Exam Browser Verificator",
                 "enableScrollLock": "Enable scroll lock (iOS)",
                 "enableScrollLock_tooltip": "With the scroll lock button and/or side menu item, web page scrolling, selecting text and the text magnifier can be disabled. This can facilitate using drag-and-drop and drawing question types. (iOS only)",
                 "showScrollLockButton": "Show scroll lock button (iOS)",
                 "showScrollLockButton_tooltip": "Shows the scroll lock button in the Dock if the scroll lock feature is enabled (iOS only)",
                 "showQuitButton": "Show quit button",
-                "showQuitButton_tooltip": "Shows the Quit SEB/Session Dock button",
+                "showQuitButton_tooltip": "Shows the Quit MUT Exam Browser/Session Dock button",
                 "showScanQRCodeButton": "Show scan QR code button (iOS)",
-                "showScanQRCodeButton_tooltip": "Shows Dock button which allows to start an exam or to reconfigure SEB by scanning a QR code with a SEB link. The button is only displayed if QR Code Config is enabled in Config File pane and if not running in secure exam mode",
+                "showScanQRCodeButton_tooltip": "Shows Dock button which allows to start an exam or to reconfigure MUT Exam Browser by scanning a QR code with a MUT Exam Browser link. The button is only displayed if QR Code Config is enabled in Config File pane and if not running in secure exam mode",
                 "showNavigationButtons": "Show navigation buttons (iOS)",
-                "showNavigationButtons_tooltip": "Shows navigation buttons (back/forward) in the SEB for iOS Dock. Otherwise these buttons are displayed in the browser toolbar (if enabled), or in the side menu.",
+                "showNavigationButtons_tooltip": "Shows navigation buttons (back/forward) in the MUT Exam Browser for iOS Dock. Otherwise these buttons are displayed in the browser toolbar (if enabled), or in the side menu.",
                 "hideWiFiControls": "Hide Wi-Fi controls (Mac)",
-                "hideWiFiControls_tooltip": "Hides the Wi-Fi control in the SEB Dock/Taskbar and from macOS 27 also the one in the menu bar in AAC Assessment Mode"
+                "hideWiFiControls_tooltip": "Hides the Wi-Fi control in the MUT Exam Browser Dock/Taskbar and from macOS 27 also the one in the menu bar in AAC Assessment Mode"
             },
             "zoom": {
                 "title": "Enable Zoom (Win/Mac)",
@@ -1289,16 +1289,16 @@
             "audio": {
                 "title": "Audio Control",
                 "enableControl": "Show audio controls",
-                "enableControl_tooltip": "Displays an audio control in the SEB taskbar",
+                "enableControl_tooltip": "Displays an audio control in the MUT Exam Browser taskbar",
                 "mute": "Mute audio on startup",
-                "mute_tooltip": "The audio is muted when the SEB/exam starts",
+                "mute_tooltip": "The audio is muted when the MUT Exam Browser/exam starts",
                 "volume": "Set initial volume level",
-                "volume_tooltip": "The volume level after starting SEB/exam"
+                "volume_tooltip": "The volume level after starting MUT Exam Browser/exam"
             },
             "spellChecker": {
                 "title": "Spell Checker",
                 "allow": "Allow spell checking (Win supports English only)",
-                "allow_tooltip": "Allow to use 'Check spelling' in the SEB browser",
+                "allow_tooltip": "Allow to use 'Check spelling' in the MUT Exam Browser",
                 "allowDict": "Allow dictionary lookup (Mac)",
                 "allowDict_tooltip": "Allow to use the OS X dictionary lookup using a 3 finger tap"
             },
@@ -1360,14 +1360,14 @@
                 "toolbar_tooltip": "This enables access to the print and download dialogs",
                 "print": "Allow printing of web content (Win)",
                 "print_tooltip": "This does not allow printing via internet PDF reader (see below)!",
-                "cache": "Delete cache when re-configuring or terminating SEB (Win)",
+                "cache": "Delete cache when re-configuring or terminating MUT Exam Browser (Win)",
                 "cache_tooltip": "This setting is ignored if 'Clear browser session when ending' in section Exam > Session Handling is deactivated!",
                 "errorReload": "Reload on Error",
                 "errorReload_tooltip": "In some web applications, retrying to load a failed URL after a connection error causes issues. When enabled, a full page reload is performed instead",
                 "browserWindowWebViewClassicHideDeprecationNote": "Disable classic WebView deprecation warning",
-                "browserWindowWebViewClassicHideDeprecationNote_tooltip": "Classic WebView is deprecated on macOS and no longer supported on iOS/iPadOS! The used SEB assessment solution integration/settings might no longer work and need to be updated to support the modern WebView. This warning is displayed on top of browser windows/tabs when settings require the classic WebView. You can disable this warning being displayed, but if you are the vendor of an assessment system which isn't yet compatible with the modern WebView, you need to update your integration now (use SEB Javascript API instead of HTTP header check for BEK/CK, see safeexambrowser.org/developer).",
+                "browserWindowWebViewClassicHideDeprecationNote_tooltip": "Classic WebView is deprecated on macOS and no longer supported on iOS/iPadOS! The used MUT Exam Browser assessment solution integration/settings might no longer work and need to be updated to support the modern WebView. This warning is displayed on top of browser windows/tabs when settings require the classic WebView. You can disable this warning being displayed, but if you are the vendor of an assessment system which isn't yet compatible with the modern WebView, you need to update your integration now (use MUT Exam Browser JavaScript API instead of HTTP header check for BEK/CK, see safeexambrowser.org/developer).",
                 "enableRightMouse": "Enable right mouse button (Mac)",
-                "enableRightMouse_tooltip": "Enable to access context menu for Web Inspector in SEB for macOS (use ONLY for debugging). Disable to prevent right mouse button actions/context menu for sharing content (with modern WebView) and in browser plugins/video players",
+                "enableRightMouse_tooltip": "Enable to access context menu for Web Inspector in MUT Exam Browser for macOS (use ONLY for debugging). Disable to prevent right mouse button actions/context menu for sharing content (with modern WebView) and in browser plugins/video players",
                 "enableJavaScript": "Enable Java Script (Mac)",
                 "blockPopUpWindows": "Block Pop-Up Windows (Mac)"
             },
@@ -1416,7 +1416,7 @@
                 "title": "User agent for desktop mode",
                 "0_tooltip": "Zoom whole web pages using Ctrl-Mousewheel (Win)Mozilla/5.0 (Windows NT 10.0; WOW64; rv:52.0) Gecko/20100101 Firefox/52.0",
                 "1_tooltip": "Zoom only text on web pages using Ctrl-Mousewheel (Win)",
-                "custom_tooltip": "Custom desktop user agent string (SEB appends its version number automatically)"
+                "custom_tooltip": "Custom desktop user agent string (MUT Exam Browser appends its version number automatically)"
             },
             "uaTouch": {
                 "0": "Touch default",
@@ -1433,7 +1433,7 @@
                 "2": "Custom",
                 "3": "iPad",
                 "title": "User agent for iOS",
-                "title_tooltip": "SEB always appends its version number. Default string depends on the iOS version and therefore can differ on exam clients.",
+                "title_tooltip": "MUT Exam Browser always appends its version number. Default string depends on the iOS version and therefore can differ on exam clients.",
                 "custom_tooltip": "This text is displayed as the title of the confirmation alert and as tooltip on the icon"
             },
             "uaMac": {
@@ -1444,7 +1444,7 @@
                 "1_tooltip": "Zoom only text on web pages using Ctrl-Mousewheel (Win)",
                 "custom_tooltip": "This text is displayed as the title of the confirmation alert and as tooltip on the icon"
             },
-            "enableSebBrowser": "Use SEB without browser window",
+            "enableSebBrowser": "Use MUT Exam Browser without browser window",
             "enableSebBrowser_tooltip": "Disable this to start another application in kiosk mode (for example a virtual desktop infrastructure client",
             "policy": "Select Browser Engine Policy",
             "policy_tooltip": "The modern WKWebView browser engine currently doesn't support URL content filters (Network > URL Filter > Filter Embedded Content) and sending the Browser Exam and Config Key in HTTP headers (Exam Session > Use Browser & Config Keys). If one of these settings is enabled, the classic WebView is used in the Automatic policy. Prefer Modern ignores the 'Use Browser & Config Keys' option in new tabs on a different server or generally.",
@@ -1481,17 +1481,17 @@
             "dDirMac": "Download directory (Mac)",
             "custom": "Allow user to select custom download / upload directory (Win)",
             "policyTitle": "Choose file to upload (Mac)",
-            "policyTitle_tooltip": "SEB can let users choose the file to upload or automatically use the same file which was down-loaded before. If not found, a file requester or an error is presented depending on this setting.",
+            "policyTitle_tooltip": "MUT Exam Browser can let users choose the file to upload or automatically use the same file which was down-loaded before. If not found, a file requester or an error is presented depending on this setting.",
             "policy": {
                 "0": "manually with file requester",
                 "1": "by attempting to upload the same file downloaded before",
                 "2": "by only allowing to upload the same file downloaded before"
             },
             "download": "Download and open PDF files instead of displaying them inline",
-            "download_tooltip": "PDF files will not be displayed by SEB but downloaded and opened (if 'Open files after downloading' is active!) by the application set in Finder (usually Preview or Adobe Acrobat).",
+            "download_tooltip": "PDF files will not be displayed by MUT Exam Browser but downloaded and opened (if 'Open files after downloading' is active!) by the application set in Finder (usually Preview or Adobe Acrobat).",
             "allowPDFPlugin": "Allow using Acrobat Reader PDF plugin (insecure! Mac only)",
             "allowPDFPlugin_tooltip": "The Adobe Acrobat Reader browser plugin should only be used on secured managed Mac computers, at it allows limited access the file system and unlimited to cloud services",
-            "andOpen": "Download and open SEB Config Files",
+            "andOpen": "Download and open MUT Exam Browser Config Files",
             "andOpen_tooltip": "Download and open .seb config files regardless if downloading and opening other file types is allowed",
             "files": "Allow uploading files",
             "files_tooltip": "Allows uploading files, selected manually (or on macOS automatically). Currently also setting 'allow downloading and uploading files' needs to be enabled",
@@ -1518,12 +1518,12 @@
             "sessionHandling": {
                 "title": "Session Handling",
                 "text": "Use the following parameter to control whether a browser session is persistent on disk, e.g. to keep users logged in after a reconfiguration",
-                "examSessionClearCookiesOnStart": "Clear browser session when starting an exam or staring SEB",
-                "examSessionClearCookiesOnEnd": "Clear browser session when ending an exam or terminating SEB (prevents deletion of browser cache if deactivated!)"
+                "examSessionClearCookiesOnStart": "Clear browser session when starting an exam or staring MUT Exam Browser",
+                "examSessionClearCookiesOnEnd": "Clear browser session when ending an exam or terminating MUT Exam Browser (prevents deletion of browser cache if deactivated!)"
             },
             "quitLink": {
-                "title": "Link to quit SEB after exam",
-                "quitURL": "Place this quit link to the 'feedback' page displayed after an exam was successfully finished. Clicking that link will quit SEB without having to enter the quit password.",
+                "title": "Link to quit MUT Exam Browser after exam",
+                "quitURL": "Place this quit link to the 'feedback' page displayed after an exam was successfully finished. Clicking that link will quit MUT Exam Browser without having to enter the quit password.",
                 "quitURL_title": "URL",
                 "quitURLConfirm": "Ask user to confirm quitting",
                 "quitURLRestart": "Restart instead of quitting"
@@ -1533,7 +1533,7 @@
                 "text": "The back to start button reloads the exam's Start URL",
                 "restartExamUseStartURL": "Use Start URL",
                 "restartExamUseStartURL_tooltip": "The back to start button reloads the exam's Start URL",
-                "restartExamURL_text": "Enter custom URL or select 'Use Start URL' to display a back to start button in the SEB taskbar.",
+                "restartExamURL_text": "Enter custom URL or select 'Use Start URL' to display a back to start button in the MUT Exam Browser taskbar.",
                 "restartExamURL": "URL",
                 "restartExamText_text": "Title/tool tip text for the back to start button (leave empty for localized standard text)",
                 "restartExamText": "Tooltip text",
@@ -1543,7 +1543,7 @@
             "reconfigure": {
                 "title": "Reconfiguring Exam Session",
                 "examSessionReconfigureAllow": "Allow Reconfiguring",
-                "examSessionReconfigureAllow_tooltip": "Allow reconfiguring by loading an SEB exam config file (while using the client config or during an exam session). If the running session has a quit password set, indicate the allows URL of the new exam config in Reconfiguring URL (wildcard character '*' can be used).",
+                "examSessionReconfigureAllow_tooltip": "Allow reconfiguring by loading a MUT Exam Browser exam config file (while using the client config or during an exam session). If the running session has a quit password set, indicate the allows URL of the new exam config in Reconfiguring URL (wildcard character '*' can be used).",
                 "examSessionReconfigureConfigURL": "Reconfiguring URL"
             },
             "deepLinking": {
@@ -1554,15 +1554,15 @@
             "query": {
                 "title": "Query String Parameter",
                 "startURLAppendQueryParameter": "Allow Query Parameter",
-                "startURLAppendQueryParameter_tooltip": "If a seb(s):// link contains additional query string, SEB appends it to the exam's Start URL."
+                "startURLAppendQueryParameter_tooltip": "If a seb(s):// link contains additional query string, MUT Exam Browser appends it to the exam's Start URL."
             }
         },
         "applicationView": {
             "allowSwitchToApplications": "Allow switching to third party application (Mac)",
-            "allowSwitchToApplications_tooltip": "Decreases security of the kiosk mode by allowing process switcher (Cmd+Tab).\nThe blacked out background of SEB also doesn't cover some alerts and modal windows in this mode.",
+            "allowSwitchToApplications_tooltip": "Decreases security of the kiosk mode by allowing process switcher (Cmd+Tab).\nThe blacked out background of MUT Exam Browser also doesn't cover some alerts and modal windows in this mode.",
             "autoQuitApplications": "Automatically quit prohibited applications (Mac)",
-            "autoQuitApplications_tooltip": "Decreases security of the kiosk mode by allowing process switcher (Cmd+Tab).\nThe blacked out background of SEB also doesn't cover some alerts and modal windows in this mode.",
-            "allowFlashFullscreen": "SEB will attempt to quit prohibited applications automatically but nicely, allowing them to save edited documents",
+            "autoQuitApplications_tooltip": "Decreases security of the kiosk mode by allowing process switcher (Cmd+Tab).\nThe blacked out background of MUT Exam Browser also doesn't cover some alerts and modal windows in this mode.",
+            "allowFlashFullscreen": "MUT Exam Browser will attempt to quit prohibited applications automatically but nicely, allowing them to save edited documents",
             "permittedProcess": {
                 "settingName": "Permitted Processes",
                 "editDialogTitle": "Permitted Process",
@@ -1592,9 +1592,9 @@
                 "iconInTaskbar": "Icon in taskbar",
                 "iconInTaskbar_tooltip": "Show icon of permitted application in task bar\n (not possible when 'run in background' is enabled).",
                 "autostart": "Autostart",
-                "autostart_tooltip": "Start the process automatically together with SEB",
+                "autostart_tooltip": "Start the process automatically together with MUT Exam Browser",
                 "runInBackground": "Allow running in background",
-                "runInBackground_tooltip": "Allow the permitted process to already be running when SEB starts.\n Such a process can't have an icon in the task bar.",
+                "runInBackground_tooltip": "Allow the permitted process to already be running when MUT Exam Browser starts.\n Such a process can't have an icon in the task bar.",
                 "allowUserToChooseApp": "Allow user to select location of application",
                 "strongKill": "Force quit (risk of data loss)",
                 "strongKill_tooltip": "Terminate process in a not-nice way,\nwhich may cause data loss if the application had unsaved data",
@@ -1603,8 +1603,8 @@
                 "allowManualStart": "Allow manual start",
                 "allowNetworkAccess": "Allow network access",
                 "teamIdentifier": "Identifier",
-                "allowOpenAndSavePanel_tooltip": "When using AAC Assessment Mode,\nSEB blocks the macOS Open File and Save As panel.\nUsers cannot browse the file system and open files manually\nin most permitted apps with AAC Multi App Mode.",
-                "allowShareSheet_tooltip": "When using AAC Assessment Mode, SEB blocks the macOS share sheet.\nUsers cannot share documents in permitted apps with AAC Multi App Mode.",
+                "allowOpenAndSavePanel_tooltip": "When using AAC Assessment Mode,\nMUT Exam Browser blocks the macOS Open File and Save As panel.\nUsers cannot browse the file system and open files manually\nin most permitted apps with AAC Multi App Mode.",
+                "allowShareSheet_tooltip": "When using AAC Assessment Mode, MUT Exam Browser blocks the macOS share sheet.\nUsers cannot share documents in permitted apps with AAC Multi App Mode.",
                 "allowManualStart_tooltip": "Allow user to start the additional application with its Dock icon.\nOtherwise the app can be started by downloading and opening its documents",
                 "allowNetworkAccess_tooltip": "Allow the permitted app in AAC Multi App Mode to access the network/internet",
                 "teamIdentifier_tooltip": "Team identifier of the app's code signature",
@@ -1654,7 +1654,7 @@
             },
             "proxySettingsPolicy": {
                 "0": "Use system proxy settings",
-                "1": "Use SEB proxy settings"
+                "1": "Use MUT Exam Browser proxy settings"
             },
             "ExcludeSimpleHostnames": "Exclude simple hostnames",
             "ExceptionsList": "Bypass proxy settings for these hosts and domains",
@@ -1699,36 +1699,36 @@
         },
         "securityView": {
             "sebService": {
-                "title": "SEB Service (Win)",
+                "title": "MUT Exam Browser Service (Win)",
                 "note": "Recommended for BYOD scenarios.",
                 "sebServicePolicy": {
-                    "0": "allow to run SEB without service",
+                    "0": "allow to run MUT Exam Browser without service",
                     "1": "display warning when service is not running",
-                    "2": "allow to use SEB only with service",
-                    "title": "SEB Service policy"
+                    "2": "allow to use MUT Exam Browser only with service",
+                    "title": "MUT Exam Browser Service policy"
                 },
-                "sebServicePolicy_tooltip": "Policy that applies when an exam client doesn't have the SEB client running",
-                "sebServiceIgnore": "Enable SEB Service Component",
-                "enableWindowsUpdate": "Allow Windows Update to run while SEB is running",
+                "sebServicePolicy_tooltip": "Policy that applies when an exam client doesn't have the MUT Exam Browser client running",
+                "sebServiceIgnore": "Enable MUT Exam Browser Service Component",
+                "enableWindowsUpdate": "Allow Windows Update to run while MUT Exam Browser is running",
                 "enableChromeNotifications": "Allow notifications from Chrome browsers",
                 "allowScreenSharing": "Allow remote session/screen sharing",
                 "allowScreenSharing2": "Allow screen capturing and recording",
-                "allowScreenSharing2_tooltip": "Controls the possibility to capture and record the user interface of Safe Exam Browser (Windows). Controls Print Screen and OS X screen capture (Mac)."
+                "allowScreenSharing2_tooltip": "Controls the possibility to capture and record the user interface of MUT Exam Browser (Windows). Controls Print Screen and OS X screen capture (Mac)."
             },
             "kioskMode": {
                 "kioskMode": "Kiosk Mode",
-                "kioskMode_tooltip": "The kiosk mode setting reflects how the computer is locked down in SEB",
+                "kioskMode_tooltip": "The kiosk mode setting reflects how the computer is locked down in MUT Exam Browser",
                 "items": {
                     "0": "Create new desktop",
                     "1": "Disable explorer Shell",
                     "2": "None (for debugging only)",
-                    "0_tooltip": "This kiosk mode may prevent specific third party software to run correctly together with SEB, like some screen recording software or the Windows onscreen keyboard.",
+                    "0_tooltip": "This kiosk mode may prevent specific third party software to run correctly together with MUT Exam Browser, like some screen recording software or the Windows onscreen keyboard.",
                     "1_tooltip": "This kiosk mode is compatible with some screen recording/proctoring software and the Windows onscreen keyboard.",
-                    "2_tooltip": "SEB runs without kiosk mode, switching to other applications is possible. Use this for debugging purposes only."
+                    "2_tooltip": "MUT Exam Browser runs without kiosk mode, switching to other applications is possible. Use this for debugging purposes only."
                 }
             },
             "screenProctoringAACCapturePolicy": "Screen proctoring capture under AAC (Mac)",
-            "screenProctoringAACCapturePolicy_tooltip": "Under AAC (Assessment Mode) the system screen capture returns black, so screen proctoring captures SEB's own windows instead. Choose which windows are captured, or disable using AAC when screen proctoring is enabled.",
+            "screenProctoringAACCapturePolicy_tooltip": "Under AAC (Assessment Mode) the system screen capture returns black, so screen proctoring captures MUT Exam Browser's own windows instead. Choose which windows are captured, or disable using AAC when screen proctoring is enabled.",
             "screenProctoringAACCapturePolicy_0": "Don't use AAC (disable Assessment Mode)",
             "screenProctoringAACCapturePolicy_1": "Capture active window only",
             "screenProctoringAACCapturePolicy_2": "Capture all windows (composited)",
@@ -1742,7 +1742,7 @@
                 "allowedDisplayBuiltinEnforce": "Enforce built-in display",
                 "allowedDisplayBuiltinEnforce_tooltip": "Enforces using the built-in display: If none is available, refuses to run",
                 "allowVirtualMachine": "Allow to run inside virtual machine",
-                "allowVirtualMachine_tooltip": "Indicates if SEB is allowed to run in a virtual machine or not (in order to prevent potential manipulation)",
+                "allowVirtualMachine_tooltip": "Indicates if MUT Exam Browser is allowed to run in a virtual machine or not (in order to prevent potential manipulation)",
                 "allowedDisplaysMaxNumber": "Maximum allowed number of connected displays",
                 "allowedDisplaysMaxNumber_tooltip": "If more displays are connected, this are blanked with an orange full screen window",
                 "enablePrivateClipboard_tooltip": "Private clipboard should always be used beside when working with third party application in managed/virtual machine",
@@ -1750,16 +1750,16 @@
                 "enablePrivateClipboardMacEnforce_tooltip": "Private clipboard should always be used beside when working with third party application in managed/virtual machine",
                 "enablePrivateClipboard": "Use private clipboard (Mac)",
                 "allowedDisplaysIgnoreFailure": "Ignore errors when validating display configuration.",
-                "allowedDisplaysIgnoreFailure_tooltip": "Needs to be active when using SEB inside a virtual machine",
+                "allowedDisplaysIgnoreFailure_tooltip": "Needs to be active when using MUT Exam Browser inside a virtual machine",
                 "enableCursorVerification": "Enable Cursor Verification (Win)",
                 "enableSessionVerification": "Enable Session Verification (Win)",
                 "allowStickyKeys": "Allow to use Sticky Keys (Win)",
-                "allowStickyKeys_tooltip": "Indicates whether the sticky keys accessibility feature of the operating system may be used while SEB is running."
+                "allowStickyKeys_tooltip": "Indicates whether the sticky keys accessibility feature of the operating system may be used while MUT Exam Browser is running."
             },
             "logging": {
                 "title": "Logging",
                 "enableLogging": "Enable logging",
-                "enableLogging_tooltip": "The log can help debugging SEB (send it to the developers) and to find out about possible manipulations",
+                "enableLogging_tooltip": "The log can help debugging MUT Exam Browser (send it to the developers) and to find out about possible manipulations",
                 "logDirectoryWin": "Log file directory on Windows",
                 "logDirectoryOSX": "Log file directory on Mac",
                 "logLevel": "Log Level",
@@ -1794,17 +1794,17 @@
                 "minMacOSVersion_11": "OS X 13 Ventura",
                 "minMacOSVersion_12": "OS X 14 Sonoma",
                 "enableAppSwitcherCheck": "Disable app switcher when starting",
-                "enableAppSwitcherCheck_tooltip": "SEB checks for the command key being held down while SEB is starting up. This prevents using the application switcher to mess with SEB's kiosk mode",
+                "enableAppSwitcherCheck_tooltip": "MUT Exam Browser checks for the command key being held down while MUT Exam Browser is starting up. This prevents using the application switcher to mess with MUT Exam Browser's kiosk mode",
                 "forceAppFolderInstall": "Force installation in Applications folder",
-                "forceAppFolderInstall_tooltip": "SEB enforces to be installed in an Applications folder (/Applications or ~/Applications)",
+                "forceAppFolderInstall_tooltip": "MUT Exam Browser enforces to be installed in an Applications folder (/Applications or ~/Applications)",
                 "allowUserAppFolderInstall": "Allow also user's ~/Applications folder",
-                "allowUserAppFolderInstall_tooltip": "SEB can also be installed in the Applications folder of the current user (~/Applications)",
+                "allowUserAppFolderInstall_tooltip": "MUT Exam Browser can also be installed in the Applications folder of the current user (~/Applications)",
                 "allowSiri": "Allow to use Siri",
                 "allowSiri_tooltip": "If enabled, Siri can be used by tapping the menu bar icon, Touch Bar icon or shortcut set in System Preferences/Siri (default: hold command space). The Siri window won't be displayed though",
-                "detectStoppedProcess": "Detect when SEB process was stopped",
-                "detectStoppedProcess_tooltip": "SEB displays a lock screen (requiring to enter the quit/unlock password) if it detects its process was stopped, which can indicate manipulation",
+                "detectStoppedProcess": "Detect when MUT Exam Browser process was stopped",
+                "detectStoppedProcess_tooltip": "MUT Exam Browser displays a lock screen (requiring to enter the quit/unlock password) if it detects its process was stopped, which can indicate manipulation",
                 "allowDisplayMirroring": "Allow display mirroring (affects also AirPlay Display)",
-                "allowDisplayMirroring_tooltip": "If not selected, SEB prevents to mirror the main display to another",
+                "allowDisplayMirroring_tooltip": "If not selected, MUT Exam Browser prevents to mirror the main display to another",
                 "allowedDisplayBuiltin": "Use built-in display",
                 "allowedDisplayBuiltin_tooltip": "Use the built-in display (if available) when only one display is allowed or when switching off display mirroring",
                 "aacDnsPrePinning": "Use AAC with DNS pre-pinning",
@@ -1836,11 +1836,11 @@
                 "allowScreenCaptureiOS": "Allow Screen Capture",
                 "allowScreenCaptureiOS_tooltip": "Controls capturing the iOS device screen using AirPlay or a Lightning/USB-C cable",
                 "mobilePreventAutoLock": "Prevent auto​-lock",
-                "mobilePreventAutoLock_tooltip": "While ​SEB is running, the display isn​'t switched off and the device isn​'t locked",
+                "mobilePreventAutoLock_tooltip": "While ​MUT Exam Browser is running, the display isn​'t switched off and the device isn​'t locked",
                 "mobileSleepModeLockScreen": "Lock screen after sleep mode",
                 "mobileSleepModeLockScreen_tooltip": "On devices with iOS <= 12, sleep mode can be activated while in AAC by for example closing an iPad case. Use this option to display a lock screen when the device is woken up",
                 "allowiOSBetaVersionNumber": "Allow running on iOS beta",
-                "allowiOSBetaVersionNumber_tooltip": "SEB refuses to run on a major iOS beta version, unless it is allowed here",
+                "allowiOSBetaVersionNumber_tooltip": "MUT Exam Browser refuses to run on a major iOS beta version, unless it is allowed here",
                 "allowiOSBetaVersionNumber_0": "No Beta Version",
                 "allowiOSBetaVersionNumber_12": "Beta Version 12",
                 "allowiOSVersionNumberMajor": "Major version number",
@@ -1856,24 +1856,24 @@
             "clipboard": {
                 "0": "Allow",
                 "1": "Block",
-                "2": "SEB Only",
+                "2": "MUT Exam Browser Only",
                 "title": "Clipboard Policy",
                 "0_tooltip": "Allows the usage of the system clipboard without restrictions",
                 "1_tooltip": "Completely blocks the usage of the system clipboard by continuously cleaning the content and blocking the keyboard shortcuts for cut, copy and paste.",
-                "2_tooltip": "Continuously cleaning the content of the system clipboard and enables an isolated clipboard only working within the browser application of SEB."
+                "2_tooltip": "Continuously cleaning the content of the system clipboard and enables an isolated clipboard only working within the browser application of MUT Exam Browser."
             },
             "sebVersion": {
-                "title": "Allowed SEB Versions",
-                "sebAllowedVersions": "Allowed SEB Versions",
-                "sebAllowedVersions_note1": "Allows to specify one or more specific SEB version(s) that are excepted. A version restriction needs to have the following format:",
+                "title": "Allowed MUT Exam Browser Versions",
+                "sebAllowedVersions": "Allowed MUT Exam Browser Versions",
+                "sebAllowedVersions_note1": "Allows to specify one or more specific MUT Exam Browser version(s) that are excepted. A version restriction needs to have the following format:",
                 "sebAllowedVersions_format": "OS.Major.Minor.[Patch].[AE].[min]",
-                "sebAllowedVersions_note2": "Please enter one restriction per line, e.g. Win.3.9.min to allow all SEB for Windows versions starting with 3.9 or newer.",
-                "sebAllowedVersions_info": "List of text inputs which represent either a specific or a minimal SEB version which is allowed to access the (exam) session using current settings. The version string has the following format: [OS.major.minor(.patch)(.min)], OS and major version are mandatory, OS is either 'Win', 'Mac' or 'iOS', 'min' indicates if version shall be interpreted as minimal version this and all above are valid.",
-                "sebAllowedVersions_valmsg": "At least one SEB Version has wrong format"
+                "sebAllowedVersions_note2": "Please enter one restriction per line, e.g. Win.3.9.min to allow all MUT Exam Browser for Windows versions starting with 3.9 or newer.",
+                "sebAllowedVersions_info": "List of text inputs which represent either a specific or a minimal MUT Exam Browser version which is allowed to access the (exam) session using current settings. The version string has the following format: [OS.major.minor(.patch)(.min)], OS and major version are mandatory, OS is either 'Win', 'Mac' or 'iOS', 'min' indicates if version shall be interpreted as minimal version this and all above are valid.",
+                "sebAllowedVersions_valmsg": "At least one MUT Exam Browser Version has wrong format"
             }
         },
         "registry": {
-            "title": "While running SEB",
+            "title": "While running MUT Exam Browser",
             "insideSebEnableSwitchUser": "Enable Switch User",
             "insideSebEnableSwitchUser_tooltip": "Activates the button 'Switch User'",
             "insideSebEnableLockThisComputer": "Enable Lock this computer",
@@ -1893,7 +1893,7 @@
             "insideSebEnableNetworkConnectionSelector": "Enable network connection selector",
             "insideSebEnableNetworkConnectionSelector_tooltip": "Activates the button which allows to connect to WiFi networks, introduced in Windows 10",
             "setVmwareConfiguration": "Set VMware configuration",
-            "setVmwareConfiguration_tooltip": "Determines whether the configuration value for VMware Client Shade will be set by SEB",
+            "setVmwareConfiguration_tooltip": "Determines whether the configuration value for VMware Client Shade will be set by MUT Exam Browser",
             "enableFindPrinter": "Enable find printer in system print dialog"
         },
         "hotKeys": {
@@ -1926,19 +1926,19 @@
         "proctoring": {
             "title": "",
             "remoteProctoringViewShow": "Proctoring View Display Policy",
-            "remoteProctoringViewShow_tooltip": "Controls the general policy for the initial display of the proctoring Window in SEB. These setting have no effect on the proctor's broadcast or chat function.",
+            "remoteProctoringViewShow_tooltip": "Controls the general policy for the initial display of the proctoring Window in MUT Exam Browser. These setting have no effect on the proctor's broadcast or chat function.",
             "remoteProctoringViewShow_0": "Never",
             "remoteProctoringViewShow_1": "Allow to Show",
             "remoteProctoringViewShow_2": "Allow to Hide",
             "remoteProctoringViewShow_3": "Always",
             "screenProctoring": {
-                "title": "SEB Screen Proctoring Settings",
+                "title": "MUT Screen Proctoring Settings",
                 "enableScreenProctoring": "Enable Screen Proctoring",
-                "enableScreenProctoring_tooltip": "Enables the screen proctoring for SEB. Note the this cannot be used together with other proctoring features.",
+                "enableScreenProctoring_tooltip": "Enables the screen proctoring for MUT Exam Browser. Note the this cannot be used together with other proctoring features.",
                 "showProctoringDisclaimer": "Show Proctoring Disclaimer",
-                "showProctoringDisclaimer_tooltip": "When screen proctoring is enable, SEB shows a proctoring disclaimer dialog. If this is disabled, SEB do not show a proctoring disclaimer dialog",
+                "showProctoringDisclaimer_tooltip": "When screen proctoring is enable, MUT Exam Browser shows a proctoring disclaimer dialog. If this is disabled, MUT Exam Browser do not show a proctoring disclaimer dialog",
                 "screenProctoringScreenshotMinInterval": "Minimal Screenshot Interval (ms)",
-                "screenProctoringScreenshotMinInterval_tooltip": "The screen shot interval in milliseconds. This defines the minimum screenshot interval. After a screenshot was sent, SEB waits for this interval-time to listen to trigger again. When a trigger-event happens, SEB makes a screenshot and send it, waiting again for the next interval-time to listen to trigger again.Trigger shall be any mouse, touch or key input.",
+                "screenProctoringScreenshotMinInterval_tooltip": "The screen shot interval in milliseconds. This defines the minimum screenshot interval. After a screenshot was sent, MUT Exam Browser waits for this interval-time to listen to trigger again. When a trigger-event happens, MUT Exam Browser makes a screenshot and send it, waiting again for the next interval-time to listen to trigger again.Trigger shall be any mouse, touch or key input.",
                 "screenProctoringScreenshotMaxInterval": "Maximal Screenshot Interval (ms)",
                 "screenProctoringScreenshotMaxInterval_tooltip": "Defines the maximum interval between two screen shots in milliseconds. This is used if no user-interactions happened since last screen shot. In this case this shall defined the maximal interval time between two screen shots if no triggering (user-interaction) happens",
                 "screenProctoringImageFormat": "Image Format",
@@ -1993,8 +1993,8 @@
                 "testRunApplied": "Test Run applied",
                 "monitorExam": "Monitor Exam",
                 "downloadExamConnection": "Download Exam Connection",
-                "applySebLock": "Apply SEB Lock",
-                "sebLockApplied": "SEB Lock applied",
+                "applySebLock": "Apply MUT Exam Browser Lock",
+                "sebLockApplied": "MUT Exam Browser Lock applied",
                 "excludeFromDeletion": "Exclude from Deletion",
                 "excludedFromDeletion": "Excluded from Deletion",
                 "deleteExam": "Delete Exam"
@@ -2009,7 +2009,7 @@
         },
         "deleteDialog": {
             "title": "Delete Exam",
-            "text": "This deletes the exam and the local import of a course or quiz in SEB Server. Are you sure you want to delete this exam?",
+            "text": "This deletes the exam and the local import of a course or quiz in MUT Exam Server. Are you sure you want to delete this exam?",
             "action": "Delete"
         },
         "boxes": {
@@ -2021,17 +2021,17 @@
                 }
             },
             "sebSettings": {
-                "title": "SEB Settings",
-                "edit": "Edit SEB Settings",
-                "view": "View SEB Settings"
+                "title": "MUT Exam Browser Settings",
+                "edit": "Edit MUT Exam Browser Settings",
+                "view": "View MUT Exam Browser Settings"
             },
             "sebKeys": {
-                "title": "SEB Keys",
-                "edit": "Edit SEB Keys",
+                "title": "MUT Exam Browser Keys",
+                "edit": "Edit MUT Exam Browser Keys",
                 "configKey": "Config Key",
-                "sebServerExamKey": "SEB Server Exam Key",
+                "sebServerExamKey": "MUT Exam Server Exam Key",
                 "browserExamKey": "Browser Exam Keys",
-                "browserExamKey_tooltip": "Enter additional SEB Browser Exam Keys, separated with new lines."
+                "browserExamKey_tooltip": "Enter additional MUT Exam Browser Exam Keys, separated with new lines."
             },
             "clientGroups": {
                 "errors": {
@@ -2052,8 +2052,8 @@
             "encryptPassword": "Start/Encryption Password"
         },
         "main": {
-            "sebSettings": "SEB Settings",
-            "activeSEBClientsNote": "There are currently active SEB clients connected to this exam. Therefore it is not possible to change the SEB Settings. Please make sure there are no active SEB clients connected to the Exam before edit the SEB Setting."
+            "sebSettings": "MUT Exam Browser Settings",
+            "activeSEBClientsNote": "There are currently active MUT Exam Browser clients connected to this exam. Therefore it is not possible to change the MUT Exam Browser Settings. Please make sure there are no active MUT Exam Browser clients connected to the Exam before edit the MUT Exam Browser Setting."
         }
     },
     "monitoringExams": {
@@ -2094,16 +2094,16 @@
             "markCancel": "Mark Cancel",
             "lock": "Lock",
             "unlock": "Unlock",
-            "lockSeb": "Lock SEB Clients",
-            "unlockSeb": "Unlock SEB Clients",
-            "lockAction": "This action locks all selected SEB clients",
-            "unlockAction": "This action unlocks all selected and locked SEB clients",
+            "lockSeb": "Lock MUT Exam Browser Clients",
+            "unlockSeb": "Unlock MUT Exam Browser Clients",
+            "lockAction": "This action locks all selected MUT Exam Browser clients",
+            "unlockAction": "This action unlocks all selected and locked MUT Exam Browser clients",
             "quit": "Quit",
-            "quitSeb": "Quit SEB Clients",
-            "quitAction": "This action quits all selected SEB clients",
-            "quitQuestion": "Are you sure to quit all selected SEB clients?",
+            "quitSeb": "Quit MUT Exam Browser Clients",
+            "quitAction": "This action quits all selected MUT Exam Browser clients",
+            "quitQuestion": "Are you sure to quit all selected MUT Exam Browser clients?",
             "cancelSeb": "Mark Clients as canceled",
-            "cancelAction": "This action marks all selected SEB clients as canceled"
+            "cancelAction": "This action marks all selected MUT Exam Browser clients as canceled"
         }
     },
     "monitoringOverview": {
@@ -2161,9 +2161,9 @@
             "askKeyConnected": " Connected"
         },
         "quitAll": {
-            "title": "Quit All Active SEB Clients",
-            "button": "Quit All SEB Clients",
-            "confirmText1": "Do you really want to quit all active SEB Clients?",
+            "title": "Quit All Active MUT Exam Browser Clients",
+            "button": "Quit All MUT Exam Browser Clients",
+            "confirmText1": "Do you really want to quit all active MUT Exam Browser Clients?",
             "confirmText2": "If so, enter YES in capital letters.",
             "doQuit": "Quit All"
         }
@@ -2218,7 +2218,7 @@
             "mark-cancelled": "Mark as cancelled",
             "client": "Client",
             "groups": "Groups",
-            "sebInfo": "SEB Info",
+            "sebInfo": "MUT Exam Browser Info",
             "indicators": "Indicators",
             "backToClientList": "Back to Client List"
         },
@@ -2234,8 +2234,8 @@
         "logContainer": {
             "tableHeaders": {
                 "eventType": "Event Type",
-                "sebClientTime": "Seb Client Time",
-                "sebServerTime": "Seb Server Time",
+                "sebClientTime": "MUT Exam Browser Client Time",
+                "sebServerTime": "MUT Exam Server Time",
                 "value": "Value",
                 "message": "Message"
             },
@@ -2341,18 +2341,18 @@
         "exam-update-failed": "Exam update failed",
         "activate-screen-proctoring-failed": "Activation of screen proctoring failed",
         "deactivate-screen-proctoring-failed": "Deactivation of screen proctoring failed",
-        "no-assessment-tool": "No assessment tool connected to SEB Server. Contact your institutional Administrator.",
+        "no-assessment-tool": "No assessment tool connected to MUT Exam Server. Contact your institutional Administrator.",
         "deletion-success": "Deleted User: \"{username}\".",
         "creation-success": "Added User: \"{username}\"."
     },
     "navigation": {
-        "title": "SEB Screen Proctoring",
+        "title": "MUT Screen Proctoring",
         "signIn": "Sign in",
         "signOut": "Sign out",
         "accountSettings": "Account settings",
         "loggedInAs": "Logged in as",
         "institution": "Institution",
-        "fallbackInstitutionName": "SEB Server",
+        "fallbackInstitutionName": "MUT Exam Server",
         "routeNames": {
             "runningExams": "Running Exams",
             "analyzeExams": "Analyze Exams",
@@ -2370,7 +2370,7 @@
             "scheduledDeletion": "Scheduled Deletion"
         },
         "screenReader": {
-            "titleImage": "SEB Server Homepage",
+            "titleImage": "MUT Exam Server Homepage",
             "navigationBar": "Navigation Bar",
             "profile": "Profile",
             "institutionLogo": "Institution Logo"
@@ -2632,8 +2632,8 @@
                 "MISSING_PASSWORD": "Missing password",
                 "LMS_WARNINGS": "Warnings from the LMS",
                 "EXAM_CONSISTENCY_VALIDATION_SUPPORTER": "No Exam Supervisor defined for the Exam",
-                "EXAM_CONSISTENCY_VALIDATION_CONFIG": "No SEB Exam Configuration defined for the Exam",
-                "EXAM_CONSISTENCY_VALIDATION_SEB_RESTRICTION": "SEB restriction API available but Exam not restricted on LMS side yet",
+                "EXAM_CONSISTENCY_VALIDATION_CONFIG": "No MUT Exam Browser Exam Configuration defined for the Exam",
+                "EXAM_CONSISTENCY_VALIDATION_SEB_RESTRICTION": "MUT Exam Browser restriction API available but Exam not restricted on LMS side yet",
                 "EXAM_CONSISTENCY_VALIDATION_INDICATOR": "No Indicator defined for the Exam",
                 "EXAM_CONSISTENCY_VALIDATION_LMS_CONNECTION": "No Connection To LMS",
                 "EXAM_CONSISTENCY_VALIDATION_INVALID_ID_REFERENCE": "There seems to be an invalid exam - course identifier reference. The course cannot be found",
@@ -2641,14 +2641,14 @@
                 "EXAM_IMPORT_ERROR_AUTO_SETUP": "Exam successfully imported but some additional initialization failed",
                 "EXAM_IMPORT_ERROR_AUTO_INDICATOR": "Failed to automatically create pre-defined indicator(s) for the exam",
                 "EXAM_IMPORT_ERROR_AUTO_ATTRIBUTES": "Failed to automatically create pre-defined attributes for the exam",
-                "EXAM_IMPORT_ERROR_AUTO_RESTRICTION": "Failed to automatically apply SEB restriction for the exam to the involved LMS",
+                "EXAM_IMPORT_ERROR_AUTO_RESTRICTION": "Failed to automatically apply MUT Exam Browser restriction for the exam to the involved LMS",
                 "EXAM_IMPORT_ERROR_AUTO_CONFIG": "Failed to automatically create and link exam configuration from the exam template to the exam",
                 "EXAM_IMPORT_ERROR_AUTO_CONFIG_LINKING": "Failed to automatically link auto-generated exam configuration to the exam",
-                "CLIENT_CONNECTION_INTEGRITY_VIOLATION": "SEB client connection is not in valid state to apply requested operation",
+                "CLIENT_CONNECTION_INTEGRITY_VIOLATION": "MUT Exam Browser client connection is not in valid state to apply requested operation",
                 "NEED_CONFIRMATION": "Some additional user confirmation needed"
             },
             "validation": {
-                "changeDeniedActiveClients": "Cannot be changed while there are active SEB client connections",
+                "changeDeniedActiveClients": "Cannot be changed while there are active MUT Exam Browser client connections",
                 "collecting-strategy-not-changeable": "Not changeable once created",
                 "email": "Invalid mail address",
                 "email-notunique": "A user account with this e-mail address already exists.",
